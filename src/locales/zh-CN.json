@@ -1,0 +1,145 @@
+{
+  "home": {
+    "locationPrompt": {
+      "title": "寻找附近香氛站",
+      "description": "我们需要您的地理位置来帮助您寻找最近的 Scentation 香氛机，并查看实时的库存状态。",
+      "allow": "允许位置权限",
+      "deny": "暂不开启"
+    },
+    "hero": {
+      "title1": "您的专属香气，",
+      "title2": "随时随地。",
+      "subtitle": "在我们的智能香氛站，随时探索并感受顶级香氛。"
+    },
+    "newFragrance": {
+      "badge": "全新香氛",
+      "title": "Le Labo Santal 33 现已登陆 Scentation。",
+      "subtitle": "来看看供应地点吧！",
+      "btn": "寻找香氛站"
+    },
+    "partner": {
+      "badge": "合作优惠",
+      "title": "Scentation 现已登陆 THE CLUB！",
+      "subtitle": "立即领取专属优惠！",
+      "btn": "了解优惠"
+    },
+    "packages": {
+      "title": "充值套餐",
+      "subtitle": "购买更多喷雾代币，为您的日常香气节省更多。",
+      "popular": "最受欢迎",
+      "valid": "30天有效",
+      "buy": "立即购买"
+    },
+    "find": {
+      "title": "寻找香氛站",
+      "subtitle": "发掘附近的香氛",
+      "search": "搜索地点...",
+      "allScents": "所有香气",
+      "location_one": "{{count}} 个地点",
+      "location_other": "{{count}} 个地点",
+      "sorted": "按距离排序",
+      "noResults": "找不到符合条件的香氛站。",
+      "scents": "款香气",
+      "distanceUnknown": "距离未知",
+      "directions": "获取路线",
+      "viewMore": "查看更多香氛站"
+    }
+  },
+  "layout": {
+    "nav": {
+      "home": "首页",
+      "account": "账户"
+    },
+    "footer": {
+      "about": "关于我们",
+      "terms": "服务条款",
+      "privacy": "隐私政策",
+      "rights": "© {{year}} Scentation. 版权所有。"
+    }
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "登录以获取您的专属香气。",
+    "apple": "使用 Apple 继续",
+    "google": "使用 Google 继续",
+    "wechat": "使用 WeChat 继续",
+    "agreement": "继续即代表您同意我们的服务条款和隐私政策。"
+  },
+  "registerPhone": {
+    "error": "请输入有效的手机号码",
+    "title": "验证您的号码",
+    "subtitle": "我们将向您发送代码以验证您的账户。",
+    "mobile": "手机号码",
+    "placeholder": "1234 5678",
+    "btn": "发送代码"
+  },
+  "registerOtp": {
+    "error_length": "请输入6位数字代码",
+    "verified_title": "已验证！",
+    "verified_subtitle": "您的账户已准备就绪。",
+    "title": "输入代码",
+    "subtitle": "我们已向 {{phone}} 发送了6位数字代码",
+    "btn": "验证",
+    "not_received": "没有收到代码？",
+    "resend_in": "{{countdown}}秒后重新发送",
+    "resend": "重新发送"
+  },
+  "dashboard": {
+    "title": "欢迎回来",
+    "subtitle": "准备好体验您的专属香气了吗？",
+    "available": "可用喷洒次数",
+    "tokens": "代币",
+    "expire": "代币到期日：{{date}}",
+    "out_of_sprays": "您的喷洒次数已用尽。立即充值以保持迷人香气。",
+    "get_more": "获取更多喷洒次数",
+    "find_station": "寻找香氛站",
+    "topup_title": "为您的代币充值",
+    "topup_subtitle": "以优惠价格购买大量代币。",
+    "days_30": "个代币 (30天有效)",
+    "nearby": "附近香氛站",
+    "view_all": "查看全部"
+  },
+  "station": {
+    "not_found": "找不到香氛站",
+    "error_hardware": "硬件错误：无法喷洒香水。未扣除任何代币。",
+    "error_tokens": "代币不足，请购买更多代币。",
+    "error_stock": "所选的香水已缺货。",
+    "error_hardware_payment": "硬件错误：无法喷洒香水。您的付款已获退款。",
+    "title_select": "选择香水",
+    "out_of_stock": "已缺货",
+    "left": "剩余 {{count}} 次",
+    "empty": "已空",
+    "status_ready": "准备喷洒",
+    "token_required": "需要 1 个代币",
+    "btn_spray": "立即喷洒",
+    "connecting": "连接中...",
+    "sending_cmd": "正发送指令至香氛站。",
+    "dispensing": "正在喷洒！",
+    "place_wrist": "请将手腕置于喷嘴下方。",
+    "btn_done": "完成",
+    "oops": "糟糕！",
+    "try_again": "重试",
+    "upsell_title": "解锁高级香气",
+    "upsell_desc1": "您的代币已用完！立即充值，以超值价格获得大量喷雾代币。",
+    "upsell_desc2": "充值以获取大量喷雾代币，或立即支付单次喷洒费用。",
+    "btn_topup": "充值代币",
+    "or": "或",
+    "btn_pay": "单次付款 (${{price}})",
+    "poweredBy": "由 Stripe 提供技术支持"
+  },
+  "subscription": {
+    "success_title": "付款成功",
+    "success_subtitle": "您的代币已加至您的账户中。",
+    "title": "充值代币",
+    "popular": "最受欢迎",
+    "one_off": "单次收费",
+    "addedToBalance": "{{sprays}} 个代币将加至余额",
+    "premiumScents": "可使用所有高级香气",
+    "valid30": "有效期为 30 天",
+    "paymentMethod": "付款方式",
+    "poweredBy": "由 Stripe 提供技术支持",
+    "processing": "处理中...",
+    "payNow": "立即付款",
+    "agreement": "购买即表示您同意我们的服务条款。代币自购买之日起 30 天内有效。"
+  }
+}

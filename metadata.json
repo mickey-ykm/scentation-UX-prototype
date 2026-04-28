@@ -1,0 +1,7 @@
+{
+  "name": "Scentation Front-end Prototype",
+  "description": "A seamless Online-to-Offline (O2O) experience for discovering and dispensing premium fragrances at smart stations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
